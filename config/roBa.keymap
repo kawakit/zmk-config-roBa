@@ -101,10 +101,10 @@
 
         FUNCTION {
             bindings = <
-&kp LS(N1)  &kp N7     &kp N8        &kp N9                  &kp LS(EQUAL)                                &kp LS(N6)  &kp LBKT    &kp LS(N4)  &kp RBKT    &kp GRAVE
-&kp LS(N2)  &kp N4     &mt LSHFT N5  &kp N6                  &kp MINUS      &trans        &trans          &kp LS(N3)  &kp LS(N9)  &kp EQUAL   &kp LS(N0)  &kp SQT
-&kp N0      &kp N1     &kp N2        &kp N3                  &kp LS(N8)     &trans        &trans          &trans      &kp LS(N5)  &kp LS(N7)  &kp DOT     &lt 5 FSLH
-&kp LSHFT   &kp LCTRL  &kp LALT      &lt_to_layer_0 2 SPACE  &lt 1 SPACE    &lt 3 F3      &mt RSHFT BSPC  &lt 1 RET                                       &kp RGUI
+&kp LS(N1)  &kp N7     &kp N8        &kp N9           &kp LS(EQUAL)                                &kp LS(N6)  &kp LBKT    &kp LS(N4)  &kp RBKT    &kp GRAVE
+&kp LS(N2)  &kp N4     &mt LSHFT N5  &kp N6           &kp MINUS      &trans        &trans          &kp LS(N3)  &kp LS(N9)  &kp EQUAL   &kp LS(N0)  &kp SQT
+&kp N0      &kp N1     &kp N2        &kp N3           &kp LS(N8)     &trans        &trans          &trans      &kp LS(N5)  &kp LS(N7)  &kp DOT     &lt 5 FSLH
+&kp LSHFT   &kp LCTRL  &kp LALT      &kp KP_NUMBER_0  &lt 1 SPACE    &lt 3 F3      &mt RSHFT BSPC  &lt 1 RET                                       &kp RGUI
             >;
         };
 
